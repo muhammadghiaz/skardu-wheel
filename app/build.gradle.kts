@@ -12,7 +12,16 @@ val localProps = Properties().apply {
     val f = rootProject.file("local.properties")
     if (f.exists()) f.inputStream().use { load(it) }
 }
-fun cfg(name: String): String = System.getenv(name) ?: localProps.getProperty(name) ?: ""
+// app-config.properties holds the public server address (safe to commit: it is inside every copy of the app).
+val appConfig = Properties().apply {
+    val f = rootProject.file("app-config.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+fun cfg(name: String): String =
+    System.getenv(name)?.takeIf { it.isNotBlank() }
+        ?: localProps.getProperty(name)
+        ?: appConfig.getProperty(name)
+        ?: ""
 
 val keystorePath = cfg("KEYSTORE_FILE")
 
