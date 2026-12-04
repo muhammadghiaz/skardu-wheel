@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mountains of Baltistan above a wheel. 108dp adaptive-icon canvas, art kept in the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFF3DD"
+        android:pathData="M27,64 L44,36 L53,49 L63,31 L81,64 Z" />
+    <path
+        android:fillColor="#FFF3DD"
+        android:pathData="M44,66 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z" />
+    <path
+        android:fillColor="#1F2A30"
+        android:fillType="evenOdd"
+        android:pathData="M38,66 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z M44,66 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z" />
+    <path
+        android:fillColor="#1F2A30"
+        android:pathData="M53,56 h2 v20 h-2 Z" />
+    <path
+        android:fillColor="#1F2A30"
+        android:pathData="M44,65 h20 v2 h-20 Z" />
+    <path
+        android:fillColor="#1F2A30"
+        android:pathData="M50,66 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" />
+</vector>
